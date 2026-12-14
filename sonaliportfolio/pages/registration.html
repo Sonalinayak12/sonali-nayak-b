@@ -1,0 +1,90 @@
+
+<html>
+<head>
+<title>Student Registration</title>
+</head>
+<body>
+<center>
+<h1>STUDENT REGISTRATION & DOCUMENT SUBMISSION</h1>
+<p>Fill in the details and upload your documents.</p>
+</center>
+<form>
+<h3>Personal Information</h3>
+<table>
+<tr>
+<td>Full Name:</td>
+<td><input type="text" required></td>
+</tr>
+<tr>
+<td>Email:</td>
+<td><input type="email" required></td>
+</tr>
+<tr>
+<td>Phone Number:</td>
+<td><input type="tel"></td>
+</tr>
+<tr>
+<td>Date of Birth:</td>
+<td><input type="date"></td>
+</tr>
+<tr>
+<td>Gender:</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</td>
+</tr>
+</table>
+<h3>Educational Details</h3>
+<table>
+<tr>
+<td>College Name:</td>
+<td><input type="text"></td>
+</tr>
+<tr>
+<td>Course:</td>
+<td>
+<select>
+<option>B.Sc Computer Science</option>
+<option>BCA</option>
+<option>B.Com</option>
+<option>B.Sc IT</option>
+<option>Other</option>
+</select>
+</td>
+</tr>
+<tr>
+<td>Year of Study:</td>
+<td>
+<select>
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+</select>
+</td>
+</tr>
+</table>
+<h3>Document Upload</h3>
+<table>
+<tr>
+<td>Upload Photo:</td>
+<td><input type="file" accept="image/*"></td>
+</tr>
+<tr>
+<td>Upload Resume:</td>
+<td><input type="file" accept=".pdf,.doc,.docx"></td>
+</tr>
+<tr>
+<td>Upload Certificates:</td>
+<td><input type="file" multiple></td>
+</tr>
+</table>
+<br>
+<input type="checkbox"> I confirm that the above information is correct.
+<br><br>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</form>
+</body>
+</html>
